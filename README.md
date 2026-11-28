@@ -6,16 +6,15 @@
         <br>
         <p>
             <strong>
-            I am computer engineering, Passionate about Cibersegurity and Front-End, Problem Solver, Freelancer and Full Stack developer student..<br><br>
-                I specialize in Front-end design, I have experience working with Unity and networks. Good in algorithms, data structures, database systems, object-oriented programming, design patterns, and problem-solving skills.<br><br>
-                I will like to learn .NET, all Back-End and Front-End technologies, Linux, database technologies, cloud computing and tools to create AI..<br><br>
-                Detailed engineer, responsible and committed, with a spirit of a finished, punctual and high-quality product. Self-taught, fast learning and self-motivated.
+            I am a Cybersecurity and IT professional with experience in security operations, software testing, IT infrastructure, and technical troubleshooting, with a strong interest in Front-End Development and Full Stack technologies..<br><br>
+                My professional experience includes monitoring and investigating security incidents, analyzing suspicious activities, identifying potential threats, and working with security tools such as EDR, SIEM, and network security solutions. I also have experience in manual and automated software testing, network connectivity diagnostics, stress testing, and validation of hardware and software solutions for projects involving Amazon, NVIDIA, Oracle, and Microsoft.<br><br>
+                Additionally, I have experience in project coordination and execution, including planning, tracking activities, troubleshooting, and ensuring quality deliverables, particularly within modular project environments. On the development side, I am passionate about Front-End design and software development, with an interest in building functional, intuitive, and user-friendly applications. I am continuously expanding my knowledge of programming, databases, object-oriented programming, algorithms, data structures, and modern web development technologies. <br><br>
+                I consider myself a detail-oriented, responsible, and proactive professional with strong analytical and problem-solving skills. I am self-motivated, adaptable, and committed to continuous learning, collaboration, and delivering high-quality results..
             </strong>
         </p>
         <ul>
-            <li>🌱 <b>I’m currently  looking to learn</b>: About the area of ​​cybersecurity.</li>
+            <li>🌱 <b>I’m currently working and looking to learn</b>: About the area of ​​cybersecurity.</li>
             <li>🎯 <b>I’m currently focusing on</b>: Expanding my knowledge in other languages ​​and programming tools.</li>
-            <li>😄 <b>Fun fact</b>: I love Read(📖), Write(📝), Draw(🏞️), Codeing(💻) and Traveling(🌍).</li>
             <li>👨‍💻 <b>Project carried out during my studies</b>: <a href="https://github.com/Anet450/Proyecto-Modular-2024"> CVE-2024-SinNombre</a>.</li>
             <li>👨‍💻 <b>Project carried out during my studies</b>: <a href= "https://github.com/Anet450/BlackMoon_Trainess"> BlackMoon_Traineers</a></li>
         </ul>
@@ -70,7 +69,7 @@
             </td>
         </tr>
         <tr>
-            <td><a href="#"><img alt="Terminal" title="Terminal" height="28px"
+            <td><a href="#"><img alt="Fortinet" title="Fortinet" height="28px"
                         src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" /></a>
             </td>
             <td><a href="#"><img alt="Visual Studio" title="Visual Studio Code" height="28px"
@@ -81,6 +80,19 @@
                         src="https://img.icons8.com/color/48/000000/heroku.png" /></a></td>
             <td><a href="#"><img alt="Invision" title="Invision" height="28px"
                         src="https://github.com/Anet450/Anet450/assets/92694028/6338dc0e-9b09-4a40-8fb2-b93a3cf85c74" /></a></td>
+        </tr>
+     <tr>
+            <td><a href="#"><img alt="CrowStrike" title="CrowStrike" height="28px"
+                        src="https://th.bing.com/th/id/R.5f3ed4c0a76ffc4be78539c97577c437?rik=OoFkcYcF8cygAA&riu=http%3a%2f%2ftrainifytrainings.com%2fwp-content%2fuploads%2f2024%2f05%2fcrowdstrikelogo.png&ehk=Q3FkIUjHn7m5WRFp9OJrp3ELy%2bjcmdDd2cjY1rBxvlg%3d&risl=&pid=ImgRaw&r=0" /></a>
+            </td>
+            <td><a href="#"><img alt="Splunk" title="Splunk" height="28px"
+                        src="https://www.liblogo.com/img-logo/sp8697s491-splunk-logo-splunk-case-study-data-integration-.png" /></a></td>
+            <td><a href="#"><img alt="ELK" title="ELK" height="28px"
+                        src="https://th.bing.com/th/id/R.6f1a93b3f418e4f43f4c724436ef4670?rik=j%2bJDzFL2kGQRXA&pid=ImgRaw&r=0" /></a></td>
+            <td><a href="#"><img alt="INTUNE" title="INTUNE" height="28px"
+                        src="https://tse1.mm.bing.net/th/id/OIP.K14V6WanYUP7qHBn6P_ISQHaFI?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" /></a></td>
+            <td><a href="#"><img alt="NESSUS" title="NESSUS" height="28px"
+                        src="https://tse1.mm.bing.net/th/id/OIP.9eIEcsuc0PbzC4ARn_WQQgHaEa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" /></a></td>
         </tr>
     </tbody>
 </table>
